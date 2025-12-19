@@ -1,0 +1,22 @@
+# Nacos配置中心引导配置
+spring:
+  application:
+    name: leader-service
+  cloud:
+    nacos:
+      # Nacos配置中心
+      config:
+        server-addr: localhost:8848
+        namespace: public
+        group: DEFAULT_GROUP
+        file-extension: yaml
+        # 共享配置
+        shared-configs:
+          - data-id: common.yaml
+            group: DEFAULT_GROUP
+            refresh: true
+      # Nacos服务发现
+      discovery:
+        server-addr: localhost:8848
+        namespace: public
+        group: DEFAULT_GROUP

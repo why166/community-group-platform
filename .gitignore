@@ -1,0 +1,6 @@
+# 项目排除路径
+/common/target/
+/group-product-service/target/
+/group-service/target/
+/leader-service/target/
+/user-service/target/
